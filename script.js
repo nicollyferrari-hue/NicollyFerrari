@@ -1,4 +1,4 @@
-onst botoes = document.querySelectorAll ("button");
+Const botoes = document.querySelectorAll ("button");
 
                   botoes.forEach (function (botao){
                     let cutiu = false;
@@ -24,5 +24,8 @@ onst botoes = document.querySelectorAll ("button");
                 const corpoPagina = document.body;
                 if(corpoPagina.classList.contains("tema-escuro")){
                   corpoPagina.classList.remove("tema-escuro");
+                } else { corpoPagina.classList.add("tema-escuro");
+
                 }
                }
+
